@@ -1467,6 +1467,13 @@ p {
   }
 }
 
+/* a featured story card spans the full row */
+@media (min-width: 700px) {
+  .testimonial-card--wide {
+    grid-column: 1 / -1;
+  }
+}
+
 .testimonial-card {
   border: 1px solid var(--bp-line);
   border-radius: var(--radius);
