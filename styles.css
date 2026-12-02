@@ -732,28 +732,30 @@ p {
 
 /* ---------- video demo ---------- */
 
+/* flex so an odd last row (e.g. 5 videos = 3 + 2) stays centred */
 .demo-grid {
-  display: grid;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
   gap: 28px;
-  justify-items: center;
-}
-
-@media (min-width: 700px) {
-  .demo-grid {
-    grid-template-columns: repeat(2, minmax(220px, 320px));
-    justify-content: center;
-  }
-}
-
-@media (min-width: 980px) {
-  .demo-grid {
-    grid-template-columns: repeat(3, minmax(200px, 300px));
-  }
 }
 
 .demo-video {
   width: 100%;
   max-width: 320px;
+}
+
+@media (min-width: 700px) {
+  .demo-video {
+    width: calc((100% - 28px) / 2);
+  }
+}
+
+@media (min-width: 980px) {
+  .demo-video {
+    width: calc((100% - 56px) / 3);
+    max-width: 300px;
+  }
 }
 
 .demo-video video {
