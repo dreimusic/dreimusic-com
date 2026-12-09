@@ -1782,3 +1782,24 @@ p {
     transform: translateY(-50%);
   }
 }
+
+/* short buyer quote in the pricing card, right above the button */
+.pricing-card__quote {
+  margin: 0 auto 26px;
+  max-width: 460px;
+  padding: 14px 18px;
+  border-left: 3px solid var(--bp-cyan);
+  background: rgba(255, 255, 255, 0.03);
+  border-radius: 6px;
+  text-align: left;
+}
+.pricing-card__quote p {
+  margin: 0 0 6px;
+  font-size: 1.02rem;
+  font-style: italic;
+}
+.pricing-card__quote cite {
+  font-style: normal;
+  font-size: 0.82rem;
+  color: var(--bp-muted);
+}
